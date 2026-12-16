@@ -4,7 +4,7 @@ h1 {
 .card{
     border-style: solid;
     border-width: 2px;
-    border-color: brown;
+    border-color: rgb(0, 0, 0);
     width: 350px;
     text-align: center;
     border-radius: 30px;
@@ -26,4 +26,19 @@ h1 {
 }
 .card button:hover{
     background-color: burlywood;
+}
+.navbar{
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 30px;
+    padding: 11px;
+    background-color: seashell;
+}
+.navbar a{
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: crimson;
 }
