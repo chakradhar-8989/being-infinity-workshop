@@ -5,7 +5,7 @@ var users = [
         "image" : "john.png"
     },
     {
-        "name" : "Joe Deep",
+        "name" : "Jane Deep",
         "gender" : "female",
         "image" : "jane.png"
     }
@@ -18,6 +18,6 @@ function toggleUser(){
     var userImage = document.getElementById("user-image");
 
     userName.innerHTML = users[curId].name;
-    userGender.innerHTML =user[curId].gender;
+    userGender.innerHTML =users[curId].gender;
     userImage.src = users[curId].image;
 }
